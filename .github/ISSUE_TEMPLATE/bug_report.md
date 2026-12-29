@@ -20,19 +20,17 @@ List steps to reproduce the behavior:
 **Expected behavior**
 A clear and concise description of what you expected to happen.
 
-**Is the observed behavior visible to Java/Bedrock/Both Players**
-[Java Only / Bedrock Only / Both]
+**Is the observed behavior visible to Java/Bedrock/Both Players:**
+ - [Java Only / Bedrock Only / Both]
 
 **Version Information (please complete the following information):**
  - Paper Minecraft Server Version
  - AuraWilds/AuraWildsPack Version
  - Geyser/ResourcePackManager Versions (If using Bedrock Crossplay)
 
-**Smartphone (please complete the following information):**
- - Device: [e.g. iPhone6]
- - OS: [e.g. iOS8.1]
- - Browser [e.g. stock browser, safari]
- - Version [e.g. 22]
+**List of Client Mods and Server Plugins:**
+ - Client Mods:
+ - Server Plugins:
 
 **Additional context**
 Add any other context about the problem here.
