@@ -1,3 +1,7 @@
+Download AuraWilds Plugin and Resource Pack from these trusted hosts!
+
+[![Modrinth Version](https://img.shields.io/modrinth/v/aurawilds?style=flat-square&logo=modrinth&label=Modrinth)](https://modrinth.com/plugin/aurawilds) [![Hangar](https://img.shields.io/badge/Hangar-AuraWilds-blue?style=flat-square&logo=paperMC&logoColor=white)](https://hangar.papermc.io/oneeyebear/AuraWilds)
+
 ![Image showing AuraWilds Banner](https://cdn.modrinth.com/data/cached_images/4087fda0add7fc5938afde399e5de92fe1bfcb99.jpeg)
 <br>
 
